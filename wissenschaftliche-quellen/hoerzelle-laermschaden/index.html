@@ -10,7 +10,36 @@
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="stylesheet" href="/design/quellen-portal.css?v=portal3">
-<style>.qp-prose h2.section-title[data-num]::before { content: "Abschnitt " attr(data-num); }</style>
+<style>
+.qp-prose h2.section-title[data-num]::before { content: "Abschnitt " attr(data-num); }
+/* Mehr Luft beim Lesen (gilt nur für diese Seite) */
+.qp-prose p { margin-bottom: 1.5em; line-height: 1.8; }
+.qp-prose h2#teil-1 { margin-top: 0; padding-top: 0; border-top: 0; }
+.qp-prose h2.section-title[data-num] { margin-top: 56px; padding-top: 32px; }
+.qp-prose h3 { margin: 44px 0 14px; }
+.qp-prose aside.tb-note, .qp-prose .tb-k-box { margin: 32px 0; padding: 22px 26px; line-height: 1.75; }
+.qp-prose .tb-note-label, .qp-prose .tb-k-box .callout-eyebrow { margin-bottom: 10px; }
+.qp-prose .evidence-card { margin: 32px 0; }
+.qp-prose a.arrow-link { display: inline-flex; align-items: center; margin-top: 12px; padding: 12px 19px; border-radius: 999px; background: var(--p-accent); border: 1px solid var(--p-accent); color: #FFFFFF; font-size: 15px; line-height: 1.35; overflow-wrap: normal; }
+.qp-prose a.arrow-link:hover, .qp-prose a.arrow-link:focus-visible { background: var(--p-accent-hover); border-color: var(--p-accent-hover); color: #FFFFFF; }
+/* Knöpfe unten: Schrift nicht unterstreichen und beim Drüberfahren weiß lassen */
+.qp-prose a.qp-btn { text-decoration: none; }
+.qp-prose a.qp-btn.is-primary:hover, .qp-prose a.qp-btn.is-primary:focus-visible { color: #FFFFFF; }
+/* Kasten Kurzfassung */
+.qp-prose .qp-kurz { margin: 32px 0; padding: 22px 26px; background: var(--p-accent-soft); border: 1px solid var(--p-accent-border); border-left: 3.5px solid var(--p-accent); border-radius: 12px; }
+.qp-prose .qp-kurz-label { margin-bottom: 10px; font-size: 11.5px; font-weight: 700; letter-spacing: 0.13em; text-transform: uppercase; color: var(--p-accent); }
+.qp-prose .qp-kurz p, .qp-prose .qp-kurz li { font-size: 16px; line-height: 1.75; }
+.qp-prose .qp-kurz p { margin-bottom: 1em; }
+.qp-prose .qp-kurz ol { margin: 0 0 1em; padding-left: 1.4em; }
+.qp-prose .qp-kurz li { margin-bottom: 0.75em; }
+.qp-prose .qp-kurz li::marker { color: var(--p-accent); font-weight: 700; }
+.qp-prose .qp-kurz li a { font-weight: 650; }
+.qp-prose .qp-kurz > :last-child { margin-bottom: 0; }
+@media (max-width: 720px) { .qp-prose .qp-kurz { margin: 28px 0; padding: 18px 16px 18px 18px; } .qp-prose .qp-kurz p, .qp-prose .qp-kurz li { font-size: 15.5px; } .qp-prose .qp-kurz ol { padding-left: 1.2em; } }
+@media (max-width: 720px) { .qp-prose aside.tb-note, .qp-prose .tb-k-box { margin: 28px 0; padding: 18px 16px 18px 18px; } }
+@media (min-width: 761px) { .qp-article { padding-left: 60px; padding-right: 60px; } }
+@media (max-width: 1040px) { .qp-article { width: 100%; max-width: 760px; margin-left: auto; margin-right: auto; } }
+</style>
 </head>
 <body data-portal-mode="multipage" data-current-page="hoerzelle-laermschaden">
 <a class="qp-skip-link" href="#main-content">Zum Hauptinhalt</a>
@@ -78,18 +107,31 @@
     <p>Auf meiner Lärm-Seite, also meiner Seite zum lärmbedingten Tinnitus, erkläre ich Schritt für Schritt, was nach meiner Überzeugung im Ohr passiert: vom Schaden in den Hörzellen bis zum Dauerton. Hörzellen sind die Sinneszellen im Innenohr, die den Schall aufnehmen. Es gibt sie in zwei Sorten: Die inneren Hörzellen melden den Schall an den Hörnerv. Die äußeren arbeiten wie kleine Motoren, die leise Töne verstärken, bevor die inneren sie weitermelden. Meine Erklärung zum Lärm-Tinnitus habe ich mir über Jahre selbst erarbeitet, aus Studien und aus dem, was ich an meinen eigenen Ohren erlebt habe, und zwar gleich zweimal.</p>
     <p>Hier auf dieser Seite stelle ich die einzelnen Puzzleteile aus der Forschung vor, aus denen ich mir meine Erklärung auf der Lärm-Seite zusammengesetzt habe. Zu jedem Schritt zeige ich, welche Studie dahintersteht und was die Forscher dabei genau herausgefunden haben. Und ich sage jedes Mal klar dazu, wo die Forschung aufhört und wo meine eigene Schlussfolgerung anfängt.</p>
     <p>Dass ich die Forschung und meine eigene Schlussfolgerung so klar voneinander trenne, hat einen einfachen Grund: In ein lebendes menschliches Innenohr kann niemand hineinschauen, schon gar nicht mitten in einer lauten Club-Nacht. Fast alles, was man über den Lärmschaden weiß, stammt deshalb aus dem Reagenzglas, aus Tierversuchen oder aus Ohren verstorbener Menschen, die der Forschung gespendet wurden. Wie diese Puzzleteile im lebenden Menschen zusammenpassen, bleibt am Ende immer eine Schlussfolgerung, und genau diesen Schritt will ich sichtbar machen. Manche Forscher deuten dieselben Daten anders als ich, zum Beispiel bei der Frage, ob ein Tinnitus irgendwann nur noch im Gehirn sitzt. An solchen Stellen zeige ich beide Sichtweisen und sage, warum ich bei meiner bleibe.</p>
-    <p>Dabei gehe ich denselben Weg wie auf meiner Lärm-Seite. Zuerst geht es um das Calcium, das sich bei Dauerlärm in der Hörzelle anstaut, und um die Frage, warum dabei die Energie der Hörzelle entscheidet. Danach schauen wir in die Sinneshärchen hinein. Das sind die feinen, fingerartigen Fortsätze, die als Büschel oben auf jeder Hörzelle stehen. Dabei geht es darum, wie sie innen zusammengehalten werden, wie in ihrem Inneren winzige Lücken entstehen und wie die Hörzelle diese Lücken wieder flickt. Dann geht es ein Stockwerk tiefer, zu der Stelle, an der die Sinneshärchen in der Hörzelle verankert sind. Im Anschluss kommt die Frage, warum die Hörzelle einen Club-Abend sehr wahrscheinlich überlebt und warum ihr für die Reparatur nach meiner Überzeugung trotzdem oft die Energie fehlt. Und am Ende geht es darum, wie aus all dem ein Ton im Ohr wird.</p>
+    <div class="qp-kurz">
+      <div class="qp-kurz-label">Kurzfassung</div>
+      <p>Das Ganze in sieben Schritten. Mit Sinneshärchen sind die feinen, fingerartigen Fortsätze gemeint, die als Büschel oben auf jeder Hörzelle stehen.</p>
+      <ol>
+        <li><a href="#sektion-1">Calcium und Energie</a>: Bei stundenlangem Dauerlärm strömt pausenlos Calcium in die Hörzelle, und das Hinauspumpen kostet Energie. Nach meiner Überzeugung entscheidet deshalb nicht der Schalldruck allein, sondern das Zusammentreffen von Dauerbelastung und leerer Energiekasse.</li>
+        <li><a href="#sektion-2">Klammern und Lücken</a>: Im Inneren der Sinneshärchen halten winzige Klammern feine Eiweiß-Fäden zusammen, und eine davon lässt im Reagenzglas los, sobald das Calcium steigt. Nach starkem Lärm finden Forscher bei Versuchstieren Lücken in den Sinneshärchen. Ich erkläre sie mir so: Wo die Klammern losgelassen haben, hämmert der Schalldruck weiter, bis die Fäden nachgeben.</li>
+        <li><a href="#sektion-3">Reparatur</a>: Bei jungen, gesunden Mäusen, die nach dem Lärm ihre Ruhe hatten, flickten die lebenden Hörzellen solche Lücken wieder. Beim erwachsenen Menschen kann diese Reparatur nach meiner Überzeugung auf halbem Weg ins Stocken geraten, etwa wenn die Energie in der Zelle knapp ist oder der Lärm nicht aufhört.</li>
+        <li><a href="#sektion-4">Verankerung</a>: Bei Katzen mit bleibendem Hörverlust standen die Sinneshärchen umso schiefer, je stärker ihre Verankerung in der Hörzelle beschädigt war, und das bei lebenden Zellen. Dass das eine vom anderen kommt, ist meine Deutung.</li>
+        <li><a href="#sektion-5">Überleben der Hörzelle</a>: Rhesusaffen überstanden in einer Studie Lärm weit über einem Club-Abend, ohne dass ihre Hörzellen großflächig zugrunde gingen. Verwundbar waren dagegen ihre Nervenkontakte zum Hörnerv. Ich halte es deshalb für sehr wahrscheinlich, dass auch menschliche Hörzellen einen Club-Abend überleben, angeschlagen, aber lebendig.</li>
+        <li><a href="#sektion-6">Knappe Energie</a>: Die Hörzelle bezahlt alles aus einer einzigen Energiekasse, und das ganze Innenohr hängt an einer einzigen Blutzuleitung. Nach meiner Überzeugung bleibt einer angeschlagenen Hörzelle deshalb neben dem ständigen Pumpen nicht genug Energie für die Reparatur.</li>
+        <li><a href="#sektion-7">Wie der Ton entsteht</a>: Wo zu wenig Signal aus dem Ohr kommt, dreht das Gehirn seine Verstärkung hoch. Was es dabei verstärkt, ist nach meiner Überzeugung ein feines Störfeuer aus angeschlagenen inneren Hörzellen, und anhaltender Stress bremst für mich zusätzlich die Erholung. Ein Teil der Forschung sieht den Tinnitus nach einigen Monaten dagegen nur noch im Gehirn.</li>
+      </ol>
+      <p>Unterm Strich beginnt der Weg zurück in die Stille nach meiner Überzeugung im Ohr selbst. Wie weit er gelingt, hängt für mich davon ab, wie viel an Sinneshärchen und Nervenkontakten wirklich verloren und wie viel nur angeschlagen ist.</p>
+    </div>
+    <p>Wer den Gesamtablauf erst im Zusammenhang lesen will:<br><a class="arrow-link" href="/laermbedingter-tinnitus">Zur Seite über lärmbedingten Tinnitus&nbsp;→</a></p>
     <aside class="tb-note">
       <span class="tb-note-label">Für Leser von meiner Lärm-Seite</span>
       Dort heißen die ersten drei Schritte Stufe 1 bis 3, also der Energie-Kollaps, der mechanische Zusammenbruch und die Notrettung. Hier auf dieser Seite gehören dazu die Abschnitte 01 bis 03.
     </aside>
-    <p><strong><a class="arrow-link" href="/laermbedingter-tinnitus">Wer den Gesamtablauf erst im Zusammenhang lesen will: Hier geht es zur Seite über lärmbedingten Tinnitus →</a></strong></p>
     <aside class="tb-note">
       <span class="tb-note-label">Hinweis zu den Studien</span>
       Wo ein Name mit einer Jahreszahl in Klammern steht, ist damit eine Studie gemeint. Klickt man darauf, springt man weiter nach unten auf dieser Seite, genau zu dieser Studie. Dort stehen alle Angaben dazu, und über einen Link kommt man direkt zur Studie selbst. Steht hinter dem Namen noch „et al.“, ist das Latein und heißt „und Kollegen“. Dann haben an der Studie mehrere Forscher mitgearbeitet, und genannt wird nur der erste.
     </aside>
 
-    <h2 id="sektion-1" class="section-title" data-num="01">Wie sich Calcium anstaut und warum bei Dauerlärm die Zell-Energie entscheidet</h2>
+    <h2 id="sektion-1" class="section-title" data-num="01">Wie sich Calcium anstaut und warum bei Dauerlärm die Zell-Energie mitentscheidet</h2>
     <p>Wie auf meiner Lärm-Seite beschrieben, fängt nach meiner Überzeugung bei einer akuten oder chronischen Lärm-Überlastung im Ohr alles mit <strong>Calcium</strong> an. Das klingt erstmal komisch, denn Calcium kennt man ja aus der Milchwerbung, als Baustoff für starke Knochen. In unseren Nerven- und Sinneszellen, und damit auch in der Hörzelle, hat Calcium aber eine ganz andere Aufgabe: Es arbeitet dort als <strong>Schalter</strong>.</p>
     <p>Strömt Calcium in eine Nerven- oder Sinneszelle, schaltet es dort bestimmte Vorgänge ein. Wo das in der Hörzelle passiert, versteht man am besten mit dem Bild von meiner Lärm-Seite. Eine Hörzelle ist aufgebaut wie ein kleines Haus: Auf dem Dach stehen die Sinneshärchen, im Haus selbst, also im Zellkörper, arbeiten die Kraftwerke der Zelle, und ganz unten im Keller sitzt die Verbindung zum Hörnerv. Dort im Keller gibt Calcium zum Beispiel das Startsignal dafür, dass die Zelle ihren Botenstoff abgibt (<a class="qp-zitat" href="#q-9425003">Yamoah et al. 1998</a>). Mit diesem Botenstoff meldet sie dem Hörnerv: Da war ein Ton. Ausgeschaltet wird so ein Vorgang erst wieder, wenn die Zelle das Calcium hinausbefördert hat. Deshalb hält jede gesunde Hörzelle ihren Calcium-Spiegel extrem niedrig und pumpt unter ständigem Energieaufwand alles wieder hinaus, was hereinkommt. Für den normalen Hörvorgang ist Calcium also lebenswichtig, solange es bei kleinen Mengen bleibt.</p>
     <p>Kritisch wird es erst bei <strong>stundenlangem Dauerlärm</strong>, zum Beispiel bei einem Abend im Club mit rund 100 Dezibel, bei zu lauten Kopfhörern oder bei jahrelangem Lärm im Job. Denn dann strömt pausenlos Calcium in die Hörzelle, und zwar aus der Ohrflüssigkeit, mit der das Innenohr gefüllt ist. Irgendwann kommen die Calcium-Pumpen der Zelle nach meiner Überzeugung nicht mehr hinterher, und das Calcium staut sich in der Zelle an.</p>
@@ -359,7 +401,7 @@
       <p class="qp-aside-title">Auf dieser Seite</p>
       <ul class="qp-aside-list">
         <li><a href="#teil-1">Einleitung: Forschung und eigene Deutung</a></li>
-        <li><a href="#sektion-1">01 Warum bei Dauerlärm die Zell-Energie entscheidet</a></li>
+        <li><a href="#sektion-1">01 Warum bei Dauerlärm die Zell-Energie mitentscheidet</a></li>
         <li><a href="#sektion-2">02 Die Klammern im Inneren der Sinneshärchen</a></li>
         <li><a href="#sektion-3">03 Wie die Hörzelle Lücken wieder schließt</a></li>
         <li><a href="#sektion-4">04 Ein Stockwerk tiefer: die Verankerung</a></li>
